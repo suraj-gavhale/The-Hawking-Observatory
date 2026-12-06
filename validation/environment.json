@@ -1,0 +1,21 @@
+{
+  "versions_in_primary_benchmark": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "python_mc_backend": "numpy"
+  },
+  "numba": "0.68.1",
+  "sympy": "1.14.0",
+  "wolfram_kernel_version": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+  "cxx": "c++ (Debian 14.2.0-19) 14.2.0",
+  "numba_reproduction": "hawking-jumps simulate --backend numba --paths 30000 --times 0,4,12 --window-start 4 --seed 11805",
+  "refinement_reproduction": "hawking-jumps converge --weighting energy --times 0,4,12 --edges 0,.05,.15,.30,.50,.75,1 --tol 0.0003 --tail-tol 0.0001",
+  "checks": {
+    "native": 4,
+    "python": 11,
+    "benchmark": 16,
+    "wolfram": 15,
+    "sympy": 18
+  }
+}

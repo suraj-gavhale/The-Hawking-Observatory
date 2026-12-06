@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite The Hawking Observatory if you use this software in your research."
+type: software
+title: "The Hawking Observatory"
+authors:
+  - family-names: Gavhale
+    given-names: Suraj
+version: "1.2.7"
+license: MIT
+abstract: "Continuous time simulations of energy loss and emission statistics in near-extremal charged black hole models."

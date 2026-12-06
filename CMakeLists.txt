@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.12)
+project(hawking_jumps LANGUAGES CXX)
+add_executable(hawking_sim cpp/hawking_sim.cpp)
+target_compile_features(hawking_sim PRIVATE cxx_std_17)
+set_target_properties(hawking_sim PROPERTIES CXX_EXTENSIONS OFF)

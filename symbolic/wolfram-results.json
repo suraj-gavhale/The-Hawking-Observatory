@@ -1,0 +1,22 @@
+{
+  "kernel": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+  "script": "symbolic/verify.wls",
+  "checks": [
+    "scalar integrated rate",
+    "scalar retained fraction density",
+    "scalar power moment",
+    "scalar self-similar rate-fraction moment",
+    "scalar instantaneous drift in scaled units",
+    "deterministic scalar drift closure",
+    "marked beta normalization",
+    "marked mean retained fraction",
+    "channel mass below K",
+    "first waiting time survival slope",
+    "nonexponential silent interval test",
+    "RN Ricci scalar",
+    "RN mixed Einstein tensor",
+    "RN fixed-charge outer-horizon series",
+    "RN fixed-charge surface-gravity series"
+  ],
+  "failures": 0
+}

@@ -1,0 +1,63 @@
+{
+  "operation": "converge",
+  "times": [
+    0.0,
+    4.0,
+    12.0
+  ],
+  "edges": [
+    0.0,
+    0.05,
+    0.15,
+    0.3,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "model": {
+    "q": [
+      0.35,
+      0.65
+    ],
+    "m": [
+      1.0,
+      1.8
+    ],
+    "alpha": 0.25,
+    "beta": 0.4
+  },
+  "channels": 4,
+  "converged": true,
+  "window": [
+    4.0,
+    12.0
+  ],
+  "weighting": "energy",
+  "history": [
+    {
+      "channels": 8,
+      "cells": 48,
+      "channel_delta": 0.003184232938682985,
+      "grid_delta": 0.0002522657919341272,
+      "tail_bound": 0.49755685807240985,
+      "spectral_tail_bound": 0.11152568451171879
+    },
+    {
+      "channels": 16,
+      "cells": 48,
+      "channel_delta": 0.0003250209766024242,
+      "grid_delta": 0.0002633244914071203,
+      "tail_bound": 0.021692709785112983,
+      "spectral_tail_bound": 0.003553708087373551
+    },
+    {
+      "channels": 32,
+      "cells": 48,
+      "channel_delta": 1.0757108792771957e-05,
+      "grid_delta": 0.0002639588657456085,
+      "tail_bound": 2.2267749562041815e-05,
+      "spectral_tail_bound": 3.6082403343611956e-06
+    }
+  ],
+  "all_age_energy_spectrum_l1_bound": 3.6082403343611956e-06
+}
