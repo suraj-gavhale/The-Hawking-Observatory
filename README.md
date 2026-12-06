@@ -22,7 +22,7 @@ The default model extends the scalar baseline with two internal states and count
 Install the optional Numba, plotting and symbolic dependencies. The native benchmarks also require a C++17 compiler.
 
 ```sh
-python -m pip install ".\\\\\\\[fast,research]"
+python -m pip install ".[fast,research]"
 hawking-jumps simulate --backend numba --times 0,4,12 --window-start 4 --paths 30000 --seed 11805
 hawking-jumps forward --channels 32 --cells 192 --times 0,4,12
 hawking-jumps converge --weighting energy --times 0,4,12
@@ -39,22 +39,22 @@ The following commands regenerate the cross language comparison and the late win
 
 ```sh
 python validation/benchmark.py --paths 30000 --cells 192 --plot validation/benchmark.pdf
-python validation/deep\\\\\\\_window.py
+python validation/deep_window.py
 ```
 
 ## Verification and outputs
 
 ```sh
 python -m unittest discover -s tests
-python cpp/test\\\\\\\_native.py
-python validation/export\\\\\\\_results.py --out observations.json
+python cpp/test_native.py
+python validation/export_results.py --out observations.json
 ```
 
 The JSON export contains scalar trajectories, ensemble comparisons and spectra for two observation windows. The C++17 simulator writes trajectory snapshots and individual emissions as CSV. To verify the symbolic identities before building the C++ and Numba kernels, use either of these commands. The first requires WolframScript and the second uses SymPy.
 
 ```sh
-python validation/verified\\\\\\\_build.py --engine wolfram
-python validation/verified\\\\\\\_build.py --engine sympy
+python validation/verified_build.py --engine wolfram
+python validation/verified_build.py --engine sympy
 ```
 
 ## Citation and licence
